@@ -45,7 +45,7 @@ flowchart LR
 # Steps to Use the Tool
 
 For these steps let's verify a Rust hello world, we will assume that you have Kani available in your system. We will start with
-the Hello World from the Kani tutorial:
+the Hello World from the [Kani tutorial](https://model-checking.github.io/kani/install-guide.html):
 
 ```rust
 // File: test.rs
